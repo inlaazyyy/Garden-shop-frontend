@@ -136,7 +136,7 @@ export default function CartPage() {
             <div className={styles.modalContent} onClick={(e) => e.stopPropagation()}>
                 <h2>Congratulations!</h2>
                 <p>Your order has been successfully placed on the website.</p>
-                <p>A manager will contact you shortly to confirm your order.</p>
+                <p>A manager will contact you shortly to confirm your order.</p> <br/>
                 <button onClick={() => setOrderSuccess(false)}>Close</button>
             </div>
             </div>

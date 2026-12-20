@@ -4,26 +4,32 @@ import styles from './index.module.css'
 export default function Footer() {
     return (
         <footer className={styles.footer}>
-            <div className={`container ${styles.grid}`}>
+            <div className="container">
                 <h4>Contact</h4>
-                <div>
-                    <div>
-                        <p>Phone</p>
+                <div className={styles.grid}>
+                    <div className={styles.card}>
+                        <p>Phone</p><br></br>
                         <p>+7 (499) 350-66-04</p>
                     </div>
-                    <div>
-                        <p>Socials</p>
+                    <div className={styles.card}>
+                        <p>Socials</p><br></br>
                         <p>Instagram & WhatsApp</p>
                     </div>
-                    <div>
-                        <p>Address</p>
+                    <div className={styles.card}>
+                        <p>Address</p><br></br>
                         <p>Dubininskaya Ulitsa, 96, Moscow, Russia, 115093</p>
                     </div>
-                    <div>
-                        <p>Working Hours</p>
+                    <div className={styles.card}>
+                        <p>Working Hours</p><br></br>
                         <p>24 hours a day</p>
                     </div>
                 </div>
+                <iframe 
+                    src="https://www.openstreetmap.org/export/embed?bbox=37.63115108013154%2C55.71294255223882%2C37.631735801696784%2C55.7140032556895&amp;layer=mapnik"
+                    className={styles.map}
+                    title="Map"
+                >
+                </iframe><br/>
             </div>
         </footer>
     )

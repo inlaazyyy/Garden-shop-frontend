@@ -10,7 +10,7 @@
 }
 
 .catCard {
-    border: 1px solid #dddddd;
+    border: 1px solid #ddd;
     padding: 10px;
     text-align: center;
 }
@@ -22,9 +22,21 @@
 }
 
 .formBox {
-    border: 1px solid #339933;
-    padding: 20px;
+    background: #339933;
+    color: #fff;
+    padding: 25px;
     margin-bottom: 30px;
+}
+
+.form input {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 8px 12px;
+}
+
+.form input::placeholder {
+    color: #fff
 }
 
 .form {
@@ -33,6 +45,10 @@
     gap: 10px;
     max-width: 400px;
     margin-top: 10px;
+}
+
+.form button {
+    border: none;
 }
 
 .error {
