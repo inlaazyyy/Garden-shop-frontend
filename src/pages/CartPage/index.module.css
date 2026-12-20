@@ -60,3 +60,7 @@
     border: none;
     width: 100%;
 }
+
+input::placeholder {
+    color: #8b8b8b;
+}

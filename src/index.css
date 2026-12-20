@@ -27,3 +27,17 @@ button {
     margin: 0 auto;
     padding: 0 20px;
 }
+
+input, select {
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    border-radius: 0;
+    outline: none;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px #fff inset;
+    -webkit-text-fill-color: #282828;
+}
