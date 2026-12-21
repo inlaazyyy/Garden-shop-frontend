@@ -2,3 +2,9 @@
     text-align: center;
     padding: 50px 0;
 }
+
+.wrapper button {
+    background: #339933;
+    border: none;
+    color: #fff;
+}
