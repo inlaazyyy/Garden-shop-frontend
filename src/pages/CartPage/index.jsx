@@ -49,7 +49,7 @@ export default function CartPage() {
             <div>
             <p>Looks like you have no items in your basket currently.</p>
             <Link to="/products">
-                <button>Continue Shopping</button>
+                <button className={styles.emptyBtn}>Continue Shopping</button>
             </Link>
             </div>
         ) : (

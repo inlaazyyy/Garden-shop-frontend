@@ -64,3 +64,12 @@
 input::placeholder {
     color: #8b8b8b;
 }
+
+.emptyBtn {
+    background: #339933;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    margin-top: 10px;
+    font-weight: bold;
+}

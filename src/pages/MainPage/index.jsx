@@ -44,7 +44,7 @@ export default function MainPage() {
 
     return (
         <div>
-        <section className={styles.section}>
+        <section className={`${styles.section} ${styles.hero}`}>
             <h1>Amazing Discounts on Garden Products!</h1>
             <Link to="/sales">
             <button>Check out</button>

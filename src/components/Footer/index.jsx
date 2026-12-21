@@ -8,19 +8,19 @@ export default function Footer() {
                 <h4>Contact</h4>
                 <div className={styles.grid}>
                     <div className={styles.card}>
-                        <p>Phone</p><br></br>
+                        <b><p>Phone</p></b><br></br>
                         <p>+7 (499) 350-66-04</p>
                     </div>
                     <div className={styles.card}>
-                        <p>Socials</p><br></br>
+                        <b><p>Socials</p></b><br></br>
                         <p>Instagram & WhatsApp</p>
                     </div>
                     <div className={styles.card}>
-                        <p>Address</p><br></br>
+                        <b><p>Address</p></b><br></br>
                         <p>Dubininskaya Ulitsa, 96, Moscow, Russia, 115093</p>
                     </div>
                     <div className={styles.card}>
-                        <p>Working Hours</p><br></br>
+                        <b><p>Working Hours</p></b><br></br>
                         <p>24 hours a day</p>
                     </div>
                 </div>

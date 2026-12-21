@@ -9,8 +9,8 @@ export default function Header() {
     return (
         <header className={styles.header}>
             <div className={`container ${styles.inner}`}>
-                <Link to="/">
-                    <strong>Garden Shop</strong>
+                <Link to="/" className={styles.logo}>
+                    <img src="public\logo.svg" alt="Garden Shop" width="44" height="44"/>
                 </Link>
                 <nav className={styles.nav}>
                     <NavLink to="/" className={({ isActive }) => (isActive ? styles.active : '')}>

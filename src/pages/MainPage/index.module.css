@@ -66,3 +66,21 @@
 .form input {
     caret-color: #fff;
 }
+
+.hero {
+    background: #339933;
+    border: none;
+    margin-top: 15px;
+    padding: 25px 25px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.hero button {
+    background: #fff;
+    color: #282828;
+    border: none;
+    margin-top: 15px;
+    padding: 10px 24px;
+    font-weight: bold;
+}
